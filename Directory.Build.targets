@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Release binaries and PDBs name source files from the NuGet package folder, such as the entry point the test SDK
+         compiles into the test project, from /_1/. NuGet defines that folder after Directory.Build.props is read. -->
+    <PathMap Condition="'$(Configuration)' == 'Release' and '$(NuGetPackageRoot)' != ''">$(PathMap),$(NuGetPackageRoot.Replace(',', ',,').Replace('=', '=='))=/_1/</PathMap>
+  </PropertyGroup>
+</Project>

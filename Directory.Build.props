@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <!-- Release binaries and PDBs name source files from /_/, not from the folder they were built in. The compiler's
+         path map needs any comma or equals sign in that folder's path doubled. -->
+    <PathMap Condition="'$(Configuration)' == 'Release'">$(MSBuildThisFileDirectory.Replace(',', ',,').Replace('=', '=='))=/_/</PathMap>
+    <!-- The Source Link data that the SDK adds in a Git clone names the clone's local folder, which the path map does
+         not change, so Release builds leave it out. -->
+    <EnableSourceLink Condition="'$(Configuration)' == 'Release'">false</EnableSourceLink>
+    <Product>Gleaner</Product>
+    <Company>Gleaner</Company>
+    <Copyright>Copyright (c) 2026 Gleaner contributors</Copyright>
+    <Version>0.1.0</Version>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+</Project>

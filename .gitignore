@@ -1,0 +1,55 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+publish/
+*.binlog
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+
+# Test results and autotest output
+TestResults/
+autotest*/
+
+# Logs
+*.log
+*.log.1
+
+# Secrets and signing keys
+.env
+*.pfx
+*.p12
+*.pem
+*.snk
+
+# Leftovers of merges, editors and tools
+*.orig
+*.bak
+*.tmp
+
+# Files Gleaner writes in a data folder or NZB watch folder inside the repository (keep download folders outside it)
+settings.json
+queue.json
+**/queue/*.json
+history.txt
+watch-imported.json
+instance.key
+gleaner.lock
+portable.flag
+*.hdr
+*.state.json
+groups.dat
+*.corrupt-*
+*.nzb
+*.nzb.gz
+*.nzb*.imported
+*.nzb*.failed
+
+# Windows
+Thumbs.db
+desktop.ini

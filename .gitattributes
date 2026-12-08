@@ -1,0 +1,6 @@
+# Store text files with LF line endings in the repository; Git converts them for the working tree as configured.
+* text=auto
+*.cs diff=csharp
+
+# Visual Studio expects solution files with CRLF line endings.
+*.sln text eol=crlf

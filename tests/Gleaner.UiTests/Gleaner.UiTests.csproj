@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Gleaner.UiTests</RootNamespace>
+    <AssemblyName>Gleaner.UiTests</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Gleaner\Gleaner.csproj" />
+    <ProjectReference Include="..\..\src\Gleaner.DemoServer\Gleaner.DemoServer.csproj" />
+  </ItemGroup>
+
+</Project>
